@@ -279,7 +279,7 @@ Durante la demostración se puede observar:
 - El reconocimiento de intenciones mediante Amazon Lex.
 - La transferencia de conversaciones a agentes humanos.
 
-▶️ **[Ver video del chatbot funcionando](URL_DEL_VIDEO)**
+▶️ **[Ver video del chatbot funcionando](https://drive.google.com/drive/folders/15KaNcC37mTDcAdHIm9oO85Xr4NWUkXTH?usp=sharing)**
 
 ---
 
