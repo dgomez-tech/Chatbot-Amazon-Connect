@@ -257,18 +257,29 @@ Las imágenes se encuentran disponibles en el directorio
 
 ---
 
-## 🎥 Demostración del funcionamiento
+## 🌐 Demostración del proyecto
 
-El siguiente video muestra el funcionamiento del chatbot
-implementado para Conecta Company.
+La solución está integrada en una página web alojada en
+Amazon S3, desde donde los usuarios pueden interactuar
+con el chatbot de Conecta Company.
 
-La demostración permite observar la interacción desde
-la interfaz web, la navegación conversacional y
-el funcionamiento de la solución.
+### 🚀 Probar el chatbot en vivo
 
-### ▶️ Ver demostración
+🌐 **[Acceder al chatbot de Conecta Company](http://conecta-company-daniel-gomez.s3-website-us-east-1.amazonaws.com/)**
 
-[🎬 Ver video del chatbot funcionando](https://drive.google.com/drive/folders/15KaNcC37mTDcAdHIm9oO85Xr4NWUkXTH)
+### 🎥 Video demostrativo
+
+El siguiente video muestra el funcionamiento completo
+de la solución implementada.
+
+Durante la demostración se puede observar:
+
+- La interacción desde el widget web.
+- La navegación por el menú principal y los submenús.
+- El reconocimiento de intenciones mediante Amazon Lex.
+- La transferencia de conversaciones a agentes humanos.
+
+▶️ **[Ver video del chatbot funcionando](URL_DEL_VIDEO)**
 
 ---
 
